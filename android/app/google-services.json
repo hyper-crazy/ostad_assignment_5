@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "4440944028",
+    "project_id": "ostad-assignment-5",
+    "storage_bucket": "ostad-assignment-5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4440944028:android:d50319319c63ec30a0ac59",
+        "android_client_info": {
+          "package_name": "com.example.ostad_assignment_5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR7ZHdRBhsPi6X_5ajKxezS7zoSkaCzkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
